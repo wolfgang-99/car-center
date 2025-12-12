@@ -1,0 +1,4 @@
+venv
+auto_db.sqlite
+.env
+__pycache__/

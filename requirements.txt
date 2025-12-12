@@ -1,0 +1,13 @@
+livekit-agents
+livekit-plugins-deepgram 
+livekit-plugins-cartesia
+livekit-plugins-groq
+livekit-plugins-silero
+livekit-plugins-noise_cancellation
+livekit-plugins-turn_detector
+python-dotenv
+livekit-api
+flask[async]
+flask
+flask-cors
+uvicorn
